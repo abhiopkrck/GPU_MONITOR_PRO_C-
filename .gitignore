@@ -1,3 +1,16 @@
+# Compiled executable
 gpu_monitor.exe
-/gpu_monitor.exe
-src/output
+
+# Generated output folder
+src/output/
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# VS Code
+.vscode/
